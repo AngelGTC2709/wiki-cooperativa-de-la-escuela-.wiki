@@ -1,6 +1,6 @@
 # 10. Propuestas Innovadoras
 
-![Ciberseguridad Futura](https://images.unsplash.com/photo-1558494949-ef010bbbb317?q=80&w=1200&auto=format&fit=crop)
+![Ciberseguridad Futura](https://tse1.explicit.bing.net/th/id/OIP.5I2AwHtj0yLcSuniIecYYAHaE7?rs=1&pid=ImgDetMain&o=7&rm=3)
 
 1. **Regulación Proactiva de la Inteligencia Artificial:** Crear marcos legales específicos que sancionen la creación maliciosa de deepfakes y exijan marcas de agua obligatorias en contenido generado por IA.
 2. **Auditorías Obligatorias por Ley:** Exigir normativas que fuercen a empresas e instituciones a implementar auditorías de seguridad en sus bases de datos para evitar inyecciones SQL y asegurar la gestión correcta de llaves primarias/foráneas en el manejo de datos de usuarios.
