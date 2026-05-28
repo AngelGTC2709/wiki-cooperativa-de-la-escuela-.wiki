@@ -7,3 +7,5 @@
 | **Contra la intimidad** | Privacidad y Dignidad | Difusión no autorizada de datos personales, imágenes íntimas o comunicaciones privadas. | Violencia digital (Ley Olimpia), Doxing, Espionaje. |
 | **Falsificación Informática** | Fe Pública | Alteración de documentos digitales o identidades. | Deepfakes, clonación de tarjetas, alteración de registros. |
 | **Contra menores de edad** | Integridad y Libertad Sexual | Uso de la tecnología para la explotación de poblaciones vulnerables. | Grooming, producción de material de abuso infantil. |
+
+![Matriz de Seguridad](https://images.unsplash.com/photo-1560732488-6b0df240254a?q=80&w=1200&auto=format&fit=crop)
