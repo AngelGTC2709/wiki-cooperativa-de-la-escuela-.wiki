@@ -1,1 +1,1 @@
-![Cartel Ley Olimpia](/mapa_conceptual_delitos_informaticos.png)
+![Cartel Ley Olimpia](/imagenes/mapa_conceptual_delitos_informaticos.png)
