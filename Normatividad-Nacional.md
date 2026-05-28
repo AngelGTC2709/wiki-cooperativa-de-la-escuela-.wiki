@@ -1,6 +1,6 @@
 # 5. Normatividad Nacional (Legislación Mexicana)
 
-![Guardia Nacional](https://i.imgur.com/vHqN1Uu.png)
+![Guardia Nacional](https://tse4.mm.bing.net/th/id/OIP.BleQBicTkgAkTfn4oer-UQHaEH?rs=1&pid=ImgDetMain&o=7&rm=3)
 
 El marco legal en México ha evolucionado para intentar abarcar las nuevas realidades tecnológicas, apoyándose principalmente en los siguientes instrumentos:
 
