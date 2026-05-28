@@ -1,5 +1,8 @@
 # 1. Concepto y Características de los Delitos Informáticos
 
+
+![Seguridad Digital](https://images.unsplash.com/photo-1563986768609-322da13575f3?q=80&w=1200&auto=format&fit=crop)
+
 **¿Qué es un delito informático?**  
 También conocido como ciberdelito, se define como toda acción antijurídica y culpable que se lleva a cabo en el entorno digital, utilizando redes informáticas, dispositivos electrónicos o tecnologías de la información como **medio** (instrumento para cometer el delito) o como **fin** (el objetivo del ataque). Su propósito es vulnerar bienes jurídicos tutelados como la confidencialidad, la integridad de los datos, el patrimonio, la privacidad y la seguridad pública.
 
