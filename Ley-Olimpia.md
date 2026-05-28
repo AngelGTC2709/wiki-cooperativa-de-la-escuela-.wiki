@@ -14,6 +14,6 @@ Su principal objetivo es reconocer y sancionar la **violencia digital**, entendi
 **Campaña de Concientización**
 
 **Slogan:** *“Lo virtual es real: Tu intimidad es tuya, protegerla es nuestra ley.”*  
-**Hashtag:** #NoALaViolenciaDigital #LeyOlimpiaMx #PrivacidadDigital
+<img width="1056" height="1408" alt="cartel_violencia_digital" src="https://github.com/user-attachments/assets/d9c27449-04fa-4b38-aeec-ca2ed7212d8d" />
 
-*(Inserta aquí tu imagen/cartel)*
+**Hashtag:** #NoALaViolenciaDigital #LeyOlimpiaMx #PrivacidadDigital
