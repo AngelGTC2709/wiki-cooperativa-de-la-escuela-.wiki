@@ -7,4 +7,4 @@ Dada la naturaleza sin fronteras de internet, la cooperación internacional es e
 - **INTERPOL y EUROPOL:** Cuentan con centros especializados en cibercrimen (como el EC3) para coordinar operaciones globales contra botnets, foros de la dark web y redes de explotación.
 - **Tratados de Asistencia Legal Mutua (MLAT):** Acuerdos entre países para compartir pruebas digitales cruzando jurisdicciones.
 
-![Convenio de Budapest](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Council_of_Europe_logo.svg/300px-Council_of_Europe_logo.svg.png)
+![Convenio de Budapest](https://th.bing.com/th/id/OIP.fWQoI9hNhR10-hKME98g3wHaEO?w=272&h=180&c=7&r=0&o=7&pid=1.7&rm=3)
