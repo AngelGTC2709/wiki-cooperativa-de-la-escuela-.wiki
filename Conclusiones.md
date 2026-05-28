@@ -1,0 +1,5 @@
+# 11. Conclusiones
+
+A lo largo de esta investigación queda en evidencia que los delitos informáticos ya no son incidentes aislados, sino que operan como industrias ilícitas altamente sofisticadas. La legislación mexicana, aunque ha dado pasos significativos como la tipificación de los accesos ilícitos y la implementación de la Ley Olimpia, sigue estando a la zaga del vertiginoso desarrollo tecnológico.
+
+El surgimiento de herramientas basadas en IA generativa y la proliferación de dispositivos hiperconectados abren una brecha crítica en la seguridad de la información. El derecho penal debe evolucionar hacia un enfoque de cooperación internacional ágil y prevención técnica, entendiendo que la ciberseguridad ya no es solo un problema de software, sino un pilar fundamental para los derechos humanos, la protección de datos y la estabilidad económica global.
