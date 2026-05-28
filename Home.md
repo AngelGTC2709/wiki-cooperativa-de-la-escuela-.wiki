@@ -25,4 +25,4 @@ Los delitos informáticos representan una de las mayores amenazas en la era digi
 - [8. Aplicación de Legislación Penal](Aplicacion-Legislacion)
 - [9. Delitos Emergentes](Delitos-Emergentes)
 - [10. Propuestas de Mejora](Propuestas-Mejora)
-- [11. Conclusiones y bibliografia](Conclusiones y bibliografía)
+- [11. Conclusiones](Conclusiones)
